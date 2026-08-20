@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feynman Rigorous Learning"
+  short_description: "Rigorous concept, lesson, and exercise learning"
+  default_prompt: "Use $feynman-rigorous-learning to help me learn this technical material rigorously."
