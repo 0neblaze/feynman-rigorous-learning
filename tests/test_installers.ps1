@@ -341,6 +341,7 @@ try {
     Assert-True $RaceBackupMatch.Success 'no-clobber race did not report backup location'
     Assert-True (Test-Path -LiteralPath (Join-Path $RaceBackupMatch.Groups[1].Value.Trim() 'original-marker') -PathType Leaf) 'no-clobber backup lost original install'
 
+    $global:LASTEXITCODE = 0
     Write-Output 'PowerShell installer tests: PASS'
 }
 finally {
